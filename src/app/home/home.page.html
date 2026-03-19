@@ -1,6 +1,6 @@
 <ion-content [fullscreen]="true">
-<!-- BOTÃO HAMBURGUIN -->
-<!-- botão com dois pontos é o botão hanburguinho -->
+<!-- BOTÃO HAMBURGUIN
+ botão com dois pontos é o botão hanburguinho 
 <ion-menu contentId="main-content">
     <ion-header>
         <ion-toolbar>
@@ -65,5 +65,39 @@
     </ion-content>
 
 
-</div>
+</div> -->
+
+    <inon-list>
+
+<ng-container *ngFor="let livro of this.livros"> 
+    <ion-item>
+         <ion-label>
+            Titulo: {{livro.titulo}}
+         </ion-label>
+    </ion-item>
+        <ion-item>
+         <ion-label>
+            Sinopse: {{livro.sinopse}}
+         </ion-label>
+    </ion-item>
+        <ion-item>
+         <ion-label>
+            Numero de Páginas: {{livro.paginas}}
+         </ion-label>
+    </ion-item>
+    <ion-item>
+        <ion-label> Categorias </ion-label> 
+        <ng-container *ngFor="let categoria of livro.categoria">
+            <h3 *ngIf="categoria.nome" == 'Cientifico' style="color: red;">{{ categoria.nome }} </h3>
+            <h3 *ngIf="categoria.nome" == 'Auto-ajuda' style="color: blue;">{{ categoria.nome }} </h3>
+            <h3 *ngIf="categoria.nome" == 'Romance' style="color: green;">{{ categoria.nome }} </h3>
+            <h3 *ngIf="categoria.nome" == 'Ficção' style="color: purple;">{{ categoria.nome }} </h3>
+        </ng-container>
+    </ion-item>
+</ng-container>
+
+    </inon-list>
+
+
+
 </ion-content>
