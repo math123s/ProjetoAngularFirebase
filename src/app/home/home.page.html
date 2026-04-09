@@ -1,41 +1,41 @@
 <ion-content [fullscreen]="true">
 
-    <table>
-        <tr>
-            <th>ISBN</th>
-            <th>Nome</th>
-            <th>Categoria</th>
-            <th>
-                Ações
-            </th>
-        </tr>
 
-            
+    <ion-col class="ion-justfy-content-center"> 
+        <ion-row size="4">
+            <ion-card>
+                <ion-card-header>
 
-        <ng-container *ngFor="let livro of this.livros">
-            <tr>
-                <td>{{livro.isbn}}</td>
-                <td>{{livro.titulo}}</td>
-                <td>
-                    <ion-card></ion-card>
-                    <ng-container *ngFor="let cat of livro.categoria">
-                            <ion-row>
-                                <ion-col size="12"></ion-col>
-                                <ion-label>{{cat.nome}}</ion-label>
-                            </ion-row>
+                    <ion-card-title>Cadastro de Veiculos</ion-card-title>
+
+                </ion-card-header>
+
+                
+                <ion-card-content>
+                        {{ this.veiculo.modelo }}
+
+                    <ion-input [(ngModel)]="this.veiculo.modelo" label="Modelo " labelPlacement="Stacked"></ion-input>
+                    <ion-input [(ngModel)]="this.veiculo.marca" label="Marca " labelPlacement="Stacked"></ion-input>
+                    <ion-input [(ngModel)]="this.veiculo.ano" label="Ano " labelPlacement="Stacked"></ion-input>
+                    <ion-input [(ngModel)]="this.veiculo.cor" label="cor " labelPlacement="Stacked"></ion-input>
+
+                    <ion-button color="primary" fill="outline" (click)="adicionar()">Adicionar</ion-button>
+                </ion-card-content>
+            </ion-card>
+        </ion-row>
+        <ion-row size="4">
+            <ino-card>
+                <Ion-card-header>
+                    <ion-card-title>Lista de veículos</ion-card-title>
+                </Ion-card-header>
+                <ion-card-content>
+                    <ng-container *ngFor="let veiculo of this.veiculos">
+                        <ion-item>{{veiculo.modelo }}</ion-item>
+                        <ion-item>{{veiculo.mmarca }}</ion-item>
+                        <ion-item>{{veiculo.cor }}</ion-item>
                     </ng-container>
-                    </ion-card>
-                </td>
-                <td>
-                    <ion-button>
-                <ion-icon name="create-outline"></ion-icon>
-            </ion-button>
-            <ion-button>
-                <ion-icon name="trash-outline"></ion-icon>
-            </ion-button>
-                </td>
-            </tr>
-        </ng-container>
-    </table>
-
+                </ion-card-content>
+            </ino-card>
+        </ion-row>
+    </ion-col>
 </ion-content>
