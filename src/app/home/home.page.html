@@ -1,41 +1,27 @@
-<ion-content [fullscreen]="true">
+<div class="container">
+    <div class="lado_form">
+        <h1>Criar Conta</h1>
+          <div class="lado-form">
+    <h1>Criar Conta</h1>
 
+    <label>Nome</label>
+    <input type="text">
 
-    <ion-col class="ion-justfy-content-center"> 
-        <ion-row size="4">
-            <ion-card>
-                <ion-card-header>
+    <label>E-mail</label>
+    <input type="email">
 
-                    <ion-card-title>Cadastro de Veiculos</ion-card-title>
+    <label>Senha</label>
+    <input type="password">
 
-                </ion-card-header>
+    <label>Confirmar Senha</label>
+    <input type="password">
 
-                
-                <ion-card-content>
-                        {{ this.veiculo.modelo }}
+    <button class="btn-criar">Criar Conta</button>
 
-                    <ion-input [(ngModel)]="this.veiculo.modelo" label="Modelo " labelPlacement="Stacked"></ion-input>
-                    <ion-input [(ngModel)]="this.veiculo.marca" label="Marca " labelPlacement="Stacked"></ion-input>
-                    <ion-input [(ngModel)]="this.veiculo.ano" label="Ano " labelPlacement="Stacked"></ion-input>
-                    <ion-input [(ngModel)]="this.veiculo.cor" label="cor " labelPlacement="Stacked"></ion-input>
+    <p>Login com</p>
 
-                    <ion-button color="primary" fill="outline" (click)="adicionar()">Adicionar</ion-button>
-                </ion-card-content>
-            </ion-card>
-        </ion-row>
-        <ion-row size="4">
-            <ino-card>
-                <Ion-card-header>
-                    <ion-card-title>Lista de veículos</ion-card-title>
-                </Ion-card-header>
-                <ion-card-content>
-                    <ng-container *ngFor="let veiculo of this.veiculos">
-                        <ion-item>{{veiculo.modelo }}</ion-item>
-                        <ion-item>{{veiculo.mmarca }}</ion-item>
-                        <ion-item>{{veiculo.cor }}</ion-item>
-                    </ng-container>
-                </ion-card-content>
-            </ino-card>
-        </ion-row>
-    </ion-col>
-</ion-content>
+    <button class="facebook">Facebook</button>
+    <button class="Twitter">Twitter</button>
+    <button class="Google">Google</button>
+    </div>
+</div>
